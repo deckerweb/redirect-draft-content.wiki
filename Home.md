@@ -1,7 +1,7 @@
 # Redirect Draft Content
 
-Temporary draft redirects for WordPress. Temporäre Entwurfsweiterleitungen für WordPress.
+Temporary draft redirects. Temporäre Entwurfsweiterleitungen.
 
-- [English](English) · [Deutsch](Deutsch)
-- [FAQ English](FAQ-English) · [FAQ Deutsch](FAQ-Deutsch)
-- [Changelog English](Changelog-English) · [Änderungsverlauf](Changelog-Deutsch)
+- [English](https://github.com/deckerweb/redirect-draft-content/wiki/English) · [Deutsch](https://github.com/deckerweb/redirect-draft-content/wiki/Deutsch)
+- [FAQ English](https://github.com/deckerweb/redirect-draft-content/wiki/FAQ-English) · [FAQ Deutsch](https://github.com/deckerweb/redirect-draft-content/wiki/FAQ-Deutsch)
+- [Changelog English](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-English) · [Änderungsverlauf](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-Deutsch)
