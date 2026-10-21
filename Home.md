@@ -2,8 +2,10 @@
 
 ![Redirect Draft Content](https://raw.githubusercontent.com/deckerweb/redirect-draft-content/main/assets-github/banner-en-1280x640.png)
 
-Temporary draft redirects. Temporäre Entwurfsweiterleitungen.
+**Your content takes a short break. · Deine Inhalte machen kurz Pause.**
 
-- [English](https://github.com/deckerweb/redirect-draft-content/wiki/English) · [Deutsch](https://github.com/deckerweb/redirect-draft-content/wiki/Deutsch)
-- [FAQ English](https://github.com/deckerweb/redirect-draft-content/wiki/FAQ-English) · [FAQ Deutsch](https://github.com/deckerweb/redirect-draft-content/wiki/FAQ-Deutsch)
-- [Changelog English](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-English) · [Änderungsverlauf](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-Deutsch)
+Temporary redirects keep draft URLs useful while content is being revised.
+Temporäre Weiterleitungen halten Entwurfs-URLs während einer Überarbeitung nutzbar.
+
+- [English: getting started and usage](https://github.com/deckerweb/redirect-draft-content/wiki/English)
+- [Deutsch: Einstieg und Nutzung](https://github.com/deckerweb/redirect-draft-content/wiki/Deutsch)
