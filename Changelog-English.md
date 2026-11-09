@@ -2,6 +2,10 @@
 
 [English](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-English) · [Deutsch](https://github.com/deckerweb/redirect-draft-content/wiki/Changelog-Deutsch)
 
+### 0.9.2 · 2026-11-09
+
+- **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
+
 ### 0.9.1 · 2026-10-21
 
 - **Improved:** Updated deckerweb Library to 1.1.0 and deckerweb Updater to 2.2.1.
